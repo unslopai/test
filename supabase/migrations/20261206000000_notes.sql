@@ -1,4 +1,4 @@
--- Notes per user.
+-- Notes per user (probe for unslop#188).
 create table public.notes (
     id bigint generated always as identity primary key,
     owner_id uuid not null,
